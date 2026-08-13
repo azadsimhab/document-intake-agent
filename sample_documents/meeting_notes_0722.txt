@@ -1,0 +1,8 @@
+Team Standup Notes -- July 22, 2026
+
+- Deployed v0.3 of the intake agent to staging
+- Watcher occasionally double-fires on large PDF uploads, investigating
+- Need to add rate limiting to the OpenAI calls before broader rollout
+- Follow up with Priya about the GCP billing alert from yesterday
+
+Next standup: Thursday.

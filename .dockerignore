@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+.git/
+intake_memory_store/
+a2a_uploads/
+incoming/
+processed/
+sample_documents/

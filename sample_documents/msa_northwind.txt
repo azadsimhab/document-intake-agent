@@ -1,0 +1,41 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into as of
+July 1, 2026 ("Effective Date"), by and between:
+
+AntiGravity Systems, a sole proprietorship based in Vizianagaram,
+Andhra Pradesh, India ("Service Provider"), and
+
+Northwind Retail Group, a corporation with its principal place of
+business in Seattle, WA, USA ("Client").
+
+1. TERM
+This Agreement shall commence on the Effective Date and continue for
+an initial period of twelve (12) months, automatically renewing for
+successive twelve (12) month terms unless either party provides
+written notice of non-renewal at least thirty (30) days prior to the
+end of the then-current term.
+
+2. SERVICES
+Service Provider shall design, build, and maintain AI-agent-powered
+workflow automation software for Client, as further described in
+one or more Statements of Work executed under this Agreement.
+
+3. OBLIGATIONS
+Service Provider shall deliver services with reasonable skill and
+care and maintain confidentiality of Client data. Client shall
+provide timely access to systems and personnel reasonably required
+for Service Provider to perform the Services.
+
+4. TERMINATION
+Either party may terminate this Agreement for material breach upon
+thirty (30) days written notice if such breach remains uncured.
+Either party may also terminate for convenience upon sixty (60) days
+written notice.
+
+5. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of
+Delaware, without regard to its conflict of law provisions.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of
+the Effective Date.

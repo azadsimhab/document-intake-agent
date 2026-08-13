@@ -1,0 +1,27 @@
+ACME SUPPLY CO.
+1420 Industrial Parkway, Austin, TX 78701
+
+INVOICE
+
+Invoice Number: INV-2026-0042
+Invoice Date: 2026-07-15
+Due Date: 2026-08-14
+
+Bill To:
+AntiGravity Systems
+Vizianagaram, Andhra Pradesh, India
+
+Description                                Qty    Unit Price    Amount
+------------------------------------------------------------------------
+Cloud compute credits (GCP reseller)        1        $2,400.00    $2,400.00
+API integration support (10 hrs)           10          $85.00      $850.00
+Priority support add-on                     1          $150.00      $150.00
+------------------------------------------------------------------------
+                                                        Subtotal:  $3,400.00
+                                                        Tax (0%):      $0.00
+                                                        TOTAL DUE: $3,400.00
+
+Payment Terms: Net 30
+Please remit payment via wire transfer to account on file.
+
+Questions? Contact billing@acmesupply.example

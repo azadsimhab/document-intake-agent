@@ -1,0 +1,41 @@
+services:
+
+  # ── A2A / FastAPI server ───────────────────────────────────────────────────
+  a2a_server:
+    build: .
+    container_name: document-intake-a2a
+    # env_file loads every KEY=VALUE line from .env into the container's env
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      # Persist uploads, memory store, and processed docs across restarts
+      - ./a2a_uploads:/app/a2a_uploads
+      - ./intake_memory_store:/app/intake_memory_store
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/.well-known/agent.json')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+  # ── Folder watcher ─────────────────────────────────────────────────────────
+  watcher:
+    build: .
+    container_name: document-intake-watcher
+    env_file:
+      - .env
+    # Override the default CMD so this container runs watcher.py, not uvicorn
+    command: ["python", "watcher.py"]
+    volumes:
+      # Mount the watch folders so you can drop files in from the host
+      - ./incoming:/app/incoming
+      - ./processed:/app/processed
+      - ./intake_memory_store:/app/intake_memory_store
+    depends_on:
+      a2a_server:
+        condition: service_healthy
+    restart: unless-stopped
