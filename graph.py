@@ -14,8 +14,9 @@ Run:
     python graph.py ./sample_documents/invoice_acme_042.txt
 """
 import sys
+import sqlite3
 from langgraph.graph import StateGraph, END
-from langgraph.checkpoint.memory import InMemorySaver
+from langgraph.checkpoint.sqlite import SqliteSaver
 
 from state import DocumentState
 from extraction import extract_text
@@ -149,7 +150,13 @@ def build_graph():
     builder.add_edge("human_review", "persist")
     builder.add_edge("persist", END)
 
-    memory = InMemorySaver()  # swap for a persistent checkpointer (e.g. Postgres) in prod
+    # A real, disk-backed checkpointer -- thread state (including any
+    # paused-at-interrupt state) now survives a process restart, unlike
+    # InMemorySaver. check_same_thread=False because watchdog's file
+    # events in watcher.py fire from a different thread than the main
+    # one that created this connection.
+    conn = sqlite3.connect("checkpoints.db", check_same_thread=False)
+    memory = SqliteSaver(conn)
     return builder.compile(checkpointer=memory, interrupt_before=["human_review"])
 
 
