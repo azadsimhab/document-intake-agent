@@ -1,9 +1,13 @@
 venv/
-.env
 __pycache__/
-.git/
+*.pyc
+.env
+checkpoints.db
 intake_memory_store/
-a2a_uploads/
 incoming/
 processed/
-sample_documents/
+pending_review/
+approved/
+a2a_uploads/
+.git/
+*.md

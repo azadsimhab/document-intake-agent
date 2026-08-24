@@ -8,7 +8,7 @@ Pattern lineage:
   - LangMem-shaped vendor memory                  -> Long-Term Agentic Memory course
 
 No mocked tools: extraction.py reads real files, classifier.py makes
-real LLM calls. Requires OPENAI_API_KEY in the environment.
+real LLM calls. Requires GOOGLE_API_KEY in the environment.
 
 Run:
     python graph.py ./sample_documents/invoice_acme_042.txt

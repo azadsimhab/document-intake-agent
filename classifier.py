@@ -1,9 +1,9 @@
 """
 Real LLM classification and structured field extraction -- no mocked
-tools. Uses ChatOpenAI's structured-output binding, the exact pattern
+tools. Uses Gemini's structured-output binding via ChatGoogleGenerativeAI, the exact pattern
 from your Functions/Tools/Agents course and L5's Pydantic output_json.
 
-Requires OPENAI_API_KEY in the environment (see .env.example). This
+Requires GOOGLE_API_KEY in the environment (see .env.example). This
 file makes a real API call every time it runs -- that's the point.
 """
 from typing import Literal, Optional
